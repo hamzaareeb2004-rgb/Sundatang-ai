@@ -1,0 +1,127 @@
+# Comprehensive Ethnomusicological Knowledge Base: The Sundatang
+
+## 1. Organological Taxonomy and Classification
+- **Hornbostel-Sachs System:** 312.22 (Plucked necked lute / Boat-lute family).
+- **Primary Indigenous Nomenclature:**
+  - **Sundatang:** Term used across northern and central Sabah, particularly among the Rungus and Kadazandusun peoples. Derived from the Dusun root verb *dandang* or *sundang*, referencing the act of plucking or vibrating a taut string.
+  - **Gagayan:** Dialectal variation and structural variant used primarily by the Lotud sub-ethnic group in Tuaran.
+- **Geographic Distribution:** State of Sabah, East Malaysia (Northern Borneo). Concentrated in the Kudat Peninsula (Rungus territory), Tambunan Valley, Ranau, Kota Belud, and Tuaran.
+- **Ethno-Cultural Associations:** Rungus, Kadazandusun (Tambunan, Bundu, and Liwan sub-groups), Lotud, and Murut (where related variants like the *Tanggundang* exist).
+
+---
+
+## 2. Comprehensive History & Historical Evolution
+
+### Pre-Colonial Era (Ancestral Origins)
+- Originates as an indigenous innovation of the Austronesian migrations across Maritime Southeast Asia.
+- Developed primarily as a solo acoustic instrument for longhouse agrarian life.
+- Played by farmers and hunters during evening periods of rest after clearing forests or harvesting hill paddy (*tanak*).
+
+### British North Borneo Chartered Company Era (1881–1946)
+- Documented in late 19th and early 20th-century ethnographic surveys by British colonial administrators and anthropologists (e.g., I.H.N. Evans, Owen Rutter).
+- Noted as an integral component of Rungus longhouse courtship customs and secular social gatherings.
+- Lacked commercial manufacturing; every instrument was individually hand-carved by village craftsmen using local timber.
+
+### Late 20th Century Decline (1970s–2000s)
+- Experienced severe decline due to rapid socio-economic shifts, urbanization, and the introduction of mass-market Western instruments (acoustic guitar, ukulele).
+- Transmission of playing techniques, tuning systems, and carving knowledge halted as younger generations migrated to urban centers like Kota Kinabalu.
+- Classified by the Sabah Museum and Jabatan Kebudayaan dan Kesenian Negara (JKKN) as a critically endangered traditional art form by the early 2000s, with fewer than 10 master craftsmen remaining in rural Sabah.
+
+### Contemporary Revival (2010s–2026)
+- **Ethnomusicological Documentation:** Revival driven by indigenous researchers, master carvers, and cultural advocates such as Gindung Mc Feddy Simon.
+- **World Music Integration:** Spearheaded by Sabah folk-rock group **Tuni Sundatang** (formed in Ranau).
+- **Milestones:**
+  - Featured at the Rainforest World Music Festival (RWMF) in Sarawak.
+  - International performances at the Taiwan World Music Festival (2024).
+  - Awarded **Best in Asia (Asian Folk)** at the InterContinental Music Awards (2025) in Los Angeles.
+  - Modern adaptations incorporate piezoelectric pickups and preamps, allowing the Sundatang to perform alongside drums, bass, and electric guitars without losing acoustic clarity.
+
+---
+
+## 3. Physical Anatomy, Construction, and Craftsmanship
+
+### Material Selection
+- **Monoxyle Construction:** The body (soundbox) and neck are carved out of a **single solid block of hardwood**.
+- **Preferred Wood Species:**
+  - **Jackfruit Wood (*Artocarpus heterophyllus* / Dusun: *Nangka*):** Highly prized for its acoustic resonance, golden color, density, and resistance to warping.
+  - **Acacia (*Acacia mangium*):** Used in modern rural carving due to widespread availability.
+  - **Vitex (*Vitex pubescens* / Dusun: *Kulimpapa*):** Extremely dense hardwood used for durability.
+  - **Tarap (*Artocarpus odoratissimus*):** Occasionally used for lighter body frames.
+
+### Component Breakdown
+1. **Resonator (Soundbox):**
+   - Boat-shaped or elongated trapezoidal body, hollowed out from the top or back.
+   - Body depth ranges from 6 cm to 10 cm; body width ranges from 12 cm to 18 cm.
+   - Closed with a thin wooden top-plate or leave-covered backplate secured with rattan bindings (*wai*).
+   - Soundholes (*liwang*): Typically 4 to 6 small circular holes drilled in geometric patterns (cross or diamond) into the top resonator plate to project sound.
+2. **Neck and Headstock:**
+   - Slender, narrow neck protruding 50 cm to 70 cm from the resonator body.
+   - Total instrument length varies between 90 cm and 120 cm.
+   - Headstock features 2 or 3 friction-fit wooden tuning pegs (*pantuk* or *pasil*).
+3. **Frets (*Gagap*):**
+   - Made from hard wood, bamboo strips, or palm frond stems (*midrib*).
+   - Attached to the neck board using **natural beeswax (*lilin*)** or **tree resin (*galag*)**.
+   - Because the frets are held by wax rather than slotted into metal grooves, musicians physically slide or adjust fret positions to alter microtonal intervals according to regional modal preferences.
+4. **Strings (*Tali*):**
+   - **Historical:** Carved from natural palm fibers (*ijo* / *tukus* derived from the *Arenga pinnata* sugar palm) or pounded inner tree bark.
+   - **Modern:** Thin steel wires, bicycle brake cables, or bronze acoustic guitar strings (specifically .010 to .032 gauge).
+   - **Quantity:** Traditionally 2 strings (1 melody, 1 drone); modern variants frequently use 3 strings (1 melody, 2 drones/octaves).
+
+---
+
+## 4. Acoustic Physics, Tuning Systems, and Musical Structure
+
+### Structural Comparison: Sundatang vs. Sarawakian Sape
+- **Sarawak Sape:** Carved from a wide, rectangular block of wood where body and neck form a single contiguous wide board. Lacks a distinct protruding neck. Uses 4 to 6 strings.
+- **Sabah Sundatang:** Features a distinct, long, slender neck extending outward from a hollowed, boat-shaped soundbox. Uses 2 to 3 strings.
+
+### Acoustic Mechanics & String Roles
+- **Primary String (Melody / *Tali Melodi*):** Plucked across the raised beeswax frets to produce the main modal melody.
+- **Secondary String (Drone / *Tali Tingkod*):** Left open and plucked continuously in rhythmic counterpoint, producing a low fundamental frequency drone.
+
+### FFT Frequency Analysis & Regional Tunings
+Ethnomusicological studies utilizing Fast Fourier Transform (FFT) analysis categorize Sundatang tuning into two major regional frameworks:
+
+1. **Rungus Style (Kudat Peninsula / Type A Tuning):**
+   - **Open Melody String:** Tuned to **E4** (~329.6 Hz).
+   - **Open Drone String:** Tuned to **E3** (~164.8 Hz) — one octave below the melody string.
+   - **Interval Scale:** Heptatonic or pentatonic variations using moving fret adjustments.
+2. **Kadazandusun Style (Tambunan / Type B Tuning):**
+   - **Open Melody String:** Tuned to **C#4** (~277.1 Hz).
+   - **Open Drone String:** Tuned to **C#3** (~138.6 Hz).
+   - **Scale Structure:** Anhemitonic pentatonic scale, designed to mirror brass gong intervals.
+
+### Gong Ensemble Imitation (*Sopogandangan* / *Kulintangan*)
+When played solo, the Sundatang serves as a "portable orchestra." Plucking patterns imitate the complex rhythmic polyphony of traditional Sabahan gong ensembles:
+- Drone string plucking mimics the heavy bass strike of the **Gandang** or **Tawag-tawag** hanging gongs.
+- Melody string plucking reproduces the fast syncopated melodies of the small **Sanang** or **Koritikon** gongs.
+
+---
+
+## 5. Cultural Uses, Social Functions, and Folklore
+
+### Social & Agrarian Context
+- **Personal Solace:** Played by individuals on longhouse verandahs (*Lantik*) to alleviate fatigue after farm labor.
+- **Courtship (*Monompot*):** A traditional ritual among young Rungus men. A young man played the Sundatang outside a longhouse at night to court a woman. The woman, remaining inside behind woven bamboo walls, responded using a **Tongkungon** (bamboo tube zither) or **Turali** (nose flute) to signal mutual interest.
+
+### Oral Mythology and Spiritual Beliefs
+1. **The Origin of Vines (Rungus Legend):** Oral tradition states that villagers clearing forest for hill paddy (*humah*) noticed natural musical sounds produced by wind rushing across wild forest vines (*tuod*) suspended over fallen timber. Guided by the spiritual priestess (**Bobolian**), craftsmen replicated the phenomenon using hollowed wood and dried fibers.
+2. **The Legend of the Bubuha Duel:** Rungus folklore details a warrior who defended his village from a spirit named the **Bubuha**. Rather than engaging in physical combat, the warrior challenged the spirit to a Sundatang musical duel. The warrior's playing pacified the creature, securing peace for the community.
+3. **Mount Kinabalu Sacred Echoes:** Legend holds that the melancholic timbre of the Sundatang echoes the songs of the **Kukuvangah** (fairies residing within giant pitcher plants) in the valleys surrounding Mount Kinabalu (*Nabalu*).
+
+---
+
+## 6. Comprehensive Frequently Asked Questions (FAQ)
+
+- **Q: What is the Sundatang?**  
+  A: The Sundatang is a traditional 2- or 3-stringed plucked boat-lute native to the indigenous Rungus and Kadazandusun peoples of Sabah, East Malaysia.
+- **Q: How is the Sundatang constructed?**  
+  A: It is hand-carved out of a single solid block of hardwood (typically Jackfruit wood), featuring a long neck, a boat-shaped soundbox with small soundholes, steel or palm fiber strings, and movable beeswax frets.
+- **Q: What is the difference between a Sundatang and a Sape?**  
+  A: The Sarawak Sape has a wide, neckless rectangular body with 4–6 strings. The Sabah Sundatang has a long, slender neck extending out from a boat-shaped body and traditionally uses 2 or 3 strings.
+- **Q: How do you tune a Sundatang?**  
+  A: It is tuned in octaves between the drone and melody strings, commonly tuned to E3/E4 (Rungus style) or C#3/C#4 (Tambunan style). Frets are adjusted manually using melted beeswax.
+- **Q: What ethnic groups play the Sundatang?**  
+  A: Primarily the Rungus, Kadazandusun, and Lotud indigenous groups of Sabah.
+- **Q: What is Tuni Sundatang?**  
+  A: An award-winning contemporary world-music band from Ranau, Sabah, that fuses traditional Sundatang melodies with modern instruments to promote Sabahan heritage globally.
